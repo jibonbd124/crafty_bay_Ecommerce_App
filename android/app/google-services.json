@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "977900419370",
+    "project_id": "crafty-bay-82d52",
+    "storage_bucket": "crafty-bay-82d52.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:977900419370:android:c9ae59b4397172c703c653",
+        "android_client_info": {
+          "package_name": "com.example.crafty_bay"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBc7aabJPhvX7WhiE0zdK0TL9gA9FMeePg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
