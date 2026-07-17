@@ -1,5 +1,5 @@
 name: crafty_bay
-description: "A new Flutter project."
+description: "Customer App for Crafty Bay users"
 
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
 
@@ -13,12 +13,21 @@ dependencies:
   flutter:
     sdk: flutter
 
-  
+  flutter_localizations:
+    sdk: flutter
   cupertino_icons: ^1.0.8
   firebase_core:
   firebase_crashlytics: 
   firebase_analytics:  
   flutter_svg: ^2.3.0
+  intl: ^0.20.2
+  provider: ^6.1.5+1
+  shared_preferences: ^2.5.5
+  flutter_gen: ^5.15.0
+  
+
+
+   
   
 
 dev_dependencies:
@@ -32,6 +41,7 @@ dev_dependencies:
 flutter:
 
   uses-material-design: true
+  generate: true 
 
 
   assets:
