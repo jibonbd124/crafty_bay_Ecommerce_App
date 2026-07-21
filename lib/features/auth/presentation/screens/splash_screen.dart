@@ -23,7 +23,7 @@ class _SplashScreenState extends State<SplashScreen> {
 @override
   void initState() {
     super.initState();
-    _moveToNextScreen();
+    
   }
 
   Future<void> _moveToNextScreen() async {
@@ -47,11 +47,14 @@ class _SplashScreenState extends State<SplashScreen> {
               AppLogo(),
               LocaleChangerDropdown(),
               ThemeChangerDropdown(),
+              TextButton( onPressed: () {_moveToNextScreen();  },
+              child: Text('Click to Nest Screen'),),
+
               Spacer(),
               CircularProgressIndicator(),
               const SizedBox(height: 16),
-              Text('${localizations?.version ?? "Unknown"} 1.0.0')
-
+              Text('${localizations?.version ?? "Unknown"} 1.0.0'),
+              
             ],
           ),
         ),

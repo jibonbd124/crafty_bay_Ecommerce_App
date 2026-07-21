@@ -10,4 +10,22 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get version => 'Version';
+
+  @override
+  String get compliteYourProfile => 'Complite Your Profile';
+
+  @override
+  String get signUpSubTitle => 'Create an account with details';
+
+  @override
+  String get alreadyHaveAnAccount => 'Already have an account?';
+
+  @override
+  String get signIn => 'Sign In';
+
+  @override
+  String get hintEmail => 'Email';
+
+  @override
+  String get signUp => 'Sign Up';
 }

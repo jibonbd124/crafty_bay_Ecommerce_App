@@ -1,3 +1,9 @@
-{
-    "version" : "ভার্সন"
+{ 
+  "version" : "ভার্সন", 
+  "compliteYourProfile": "আপনার প্রোফাইল সম্পূর্ণ করুন", 
+  "signUpSubTitle": "আপনার তথ্য দিয়ে অ্যাকাউন্ট তৈরি করুন", 
+  "alreadyHaveAnAccount": "আপনার কি ইতিমধ্যে একটি অ্যাকাউন্ট আছে?", 
+  "signIn": "সাইন ইন", 
+  "hintEmail": "ই-মেইল", 
+  "signUp": "সাইন আপ" 
 }

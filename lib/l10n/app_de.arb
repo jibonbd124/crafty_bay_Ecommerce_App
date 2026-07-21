@@ -1,3 +1,9 @@
-{
-    "version" : "Version"
+{ 
+  "version" : "Version", 
+  "compliteYourProfile": "Vervollständigen Sie Ihr Profil", 
+  "signUpSubTitle": "Erstellen Sie ein Konto mit Ihren Daten", 
+  "alreadyHaveAnAccount": "Haben Sie bereits ein Konto?", 
+  "signIn": "Einloggen", 
+  "hintEmail": "E-Mail", 
+  "signUp": "Registrieren" 
 }

@@ -1,3 +1,11 @@
 {
-    "version" : "Version"
+   "version" : "Version",
+   
+    "compliteYourProfile": "Complite Your Profile",
+    "signUpSubTitle": "Create an account with details",
+    "alreadyHaveAnAccount": "Already have an account?",
+    "signIn": "Sign In",
+    "hintEmail": "Email",
+     "signUp": "Sign Up"
+
 }

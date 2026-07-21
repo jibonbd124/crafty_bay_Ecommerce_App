@@ -5,15 +5,6 @@ import 'package:firebase_core/firebase_core.dart';
 import 'app/crafty_bay_app.dart';
 import 'firebase_options.dart';
 
-// Initialize FVM -> Done
-// Folder structure
-// Firebase Set up -> Done
-// Crashlytics -> Done
-// Analytics -> Done
-// Theming -> Done
-// Localization
-// Provider
-
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
